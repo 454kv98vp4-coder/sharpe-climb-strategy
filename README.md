@@ -62,3 +62,9 @@ benchmark, average gross exposure about 0.67, 100% of scoring hours in the
 market, and positive mean/median returns after doubling costs to 20bp.
 These are synthetic-path results from our own simulator, not the campaign's
 256 paired paths; they do not guarantee any prize.
+
+[![make.fun · desk-sharpe-climb-20261224](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261224/454kv98vp4-coder/sharpe-climb-strategy/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261224/454kv98vp4-coder/sharpe-climb-strategy/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+
+Built for the [make.fun Sharpe-ratio climb bounty](https://make.fun/bounty/desk-sharpe-climb-20261224).
